@@ -1,0 +1,26 @@
+# Local provider/plugin cache
+.terraform/
+
+# State files: contain real values, often secrets; never commit
+*.tfstate
+*.tfstate.*
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Variable files often hold secrets
+*.tfvars
+*.tfvars.json
+
+# Override files are meant to be local-only
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI config
+.terraformrc
+terraform.rc
+/out
+.DS_Store
